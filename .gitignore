@@ -1,0 +1,67 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+env.bak/
+venv.bak/
+
+# Database
+saarthi_db/
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+saarthi-ui/node_modules/
+saarthi-ui/.next/
+saarthi-ui/out/
+saarthi-ui/.env.local
+saarthi-ui/.env.development.local
+saarthi-ui/.env.test.local
+saarthi-ui/.env.production.local
+saarthi-ui/npm-debug.log*
+saarthi-ui/yarn-debug.log*
+saarthi-ui/yarn-error.log*
+
+# OS
+Thumbs.db
+.DS_Store
