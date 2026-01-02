@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FAF9F6;
+  --foreground: #171717;
+  --sacred-ivory: #FAF9F6;
+  --deep-saffron: #FF9933;
+  --gold: #D4AF37;
+  --cream: #FFF8E7;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-playfair: var(--font-playfair);
+}
+
+body {
+  background: var(--sacred-ivory);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
